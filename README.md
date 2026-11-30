@@ -25,39 +25,37 @@ I design CI/CD pipelines that take code from commit to production with testing, 
 
 ---
 
-## Featured Work
+## Featured Labs
 
-### 🔁 Multi-Stage CI/CD Pipeline (GitLab CI). 
-A GitLab CI/CD pipeline running on my Proxmox home lab: build, test, security scan, and deploy stages as code.  
-[https://github.com/marksallee/gitlab-ci-home-lab-github]
+### ☁️ [Azure CI/CD Lab](https://github.com/marksallee/azure-ci-cd-lab)
+Feature branch to production on Azure. Pull requests need passing checks; after the merge, one container image is built once and promoted through dev, staging (with integration tests), and a manual approval gate before prod, all on Azure Container Apps.
 
-### ⚙️ Infrastructure Automation (Ansible)
-Idempotent playbooks and roles for service configuration and repeatable environment builds, the kind of automation a pipeline can call safely.
+**GitHub Actions · Azure · OIDC (no stored secrets) · Terraform**
 
-### ☁️ GCP Deployment Patterns
-VM-based deployments on GCP covering networking, storage, database setup, and configuration, WIF for secure roles, and IAM Identity Management.
+### 🔁 [GitLab CI/CD on Proxmox](https://github.com/marksallee/gitlab-ci-home-lab-github)
+A complete self-hosted CI/CD platform in my home lab: GitLab CE with a container registry, a Docker runner, and a deploy target. The pipeline lints, tests, builds, security-scans, and deploys a Flask app to staging, with a manual gate for production.
 
-### 🐘 PostgreSQL Performance
-Query optimization, database migrations with Liquibase as part of deploy, indexes for performance.
+**GitLab CI · Terraform · Ansible · Trivy · gitleaks**
 
-### AWS lab
-Self-service AWS infrastructure baseline for product teams, using terraform:  
-[https://github.com/marksallee/team-baseline-platform]
+### 🏗️ [Terraform Proxmox Lab](https://github.com/marksallee/terraform-proxmox-lab)
+Infrastructure as code for a home lab: Terraform provisions Ubuntu LXC containers on Proxmox through a reusable module with API-token auth, then hands off to Ansible to configure Nginx, a Flask app, and PostgreSQL.
+
+**Terraform · Proxmox · Ansible**
+
+### 🟧 [AWS Team Baseline Platform](https://github.com/marksallee/team-baseline-platform)
+Self-service AWS infrastructure baseline for product teams. One shared Terraform module gives each team an IAM role scoped to its own S3 buckets, with isolated state per team and CI that runs only for the team whose file changed. Designed to scale to hundreds of teams with no platform code changes, and tested without deploying to AWS.
+
+**Terraform · AWS (IAM, S3) · GitHub Actions**
 
 ---
-
-## How I Work
-
-I want deployments to be automated, versioned, tested, and repeatable. I treat pipelines and infrastructure as code, and I've discovered the incredible capabilities of  how AI-assisted tools (Claude Code especially) can find errors in logs, recommend solutions, and cut operational toil.
 
 ## Currently Exploring
 
+* Azure AZ-104 and AKS
 * Building out ArgoCD, GitLab CI, and GitHub Actions for automated deploy
-* Kubernetes delivery workflows with Helm on GKE - Kubernetes Certified Admin study
-* Pipeline security: scanning, secrets handling, and supply-chain checks
+* Kubernetes delivery workflows - Kubernetes Certified Admin study
 
 
 ---
 
-📫 [https://www.linkedin.com/in/mark-sallee-4504a28/]
-
+📫 [LinkedIn](https://www.linkedin.com/in/mark-sallee-4504a28/)
